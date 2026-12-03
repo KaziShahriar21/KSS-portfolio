@@ -936,10 +936,10 @@
 
 .resume-contact {
   align-self: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem 1.25rem;
+  display: grid;
+  gap: .25rem;
   font-size: .85rem;
+  text-align: right;
 }
 
 /* ---------- Resume sections ---------- */
