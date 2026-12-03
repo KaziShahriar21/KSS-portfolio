@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Kazi Shahriar Sharif, including an xv6 lottery scheduler and a retrieval-augmented chatbot for NSU's ECE department.">
+  <meta name="theme-color" content="#f7f8fa">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kazi Shahriar Sharif | Projects">
+  <meta property="og:description" content="Projects by Kazi Shahriar Sharif, including an xv6 lottery scheduler and a retrieval-augmented chatbot for NSU's ECE department.">
+
+  <title>Kazi Shahriar Sharif | Projects</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- ========== Header ========== -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Kazi Shahriar Sharif — Home">
+      <span class="brand-mark" aria-hidden="true">KS</span>
+      <span>
+        <span class="brand-name">Kazi Shahriar Sharif</span>
+        <span class="brand-subtitle">Computer Science &amp; Engineering</span>
+      </span>
+    </a>
+
+    <button
+      id="menu-toggle"
+      class="menu-toggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="main-navigation"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="main-navigation" class="main-navigation" aria-label="Main navigation">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="projects.html" data-page="projects.html">Projects</a>
+      <a href="resume.html" data-page="resume.html">Resume</a>
+      <a href="contact.html" data-page="contact.html" class="nav-contact">
+        Contact <span aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- ========== Main content ========== -->
+  <main id="main-content" class="container page-main">
+    <p class="eyebrow">Things I’ve worked on</p>
+    <h1 class="page-title">Selected projects</h1>
+    <p class="page-intro">
+      A selection of academic work. For each project, I explain the problem, the approach, and how
+      it was built, not just the technologies involved.
+    </p>
+
+        <section class="project-list content-section" id="project-list" aria-label="Project list">
+      <noscript>
+        <p class="section-note">
+          Project details need JavaScript to display. You can also browse my code on
+          <a href="https://github.com/KaziShahriar21">GitHub</a>.
+        </p>
+      </noscript>
+    </section>
+
+    <!-- More projects -->
+    <section class="content-section future-work">
+      <div class="surface-card">
+        <span class="card-kicker">MORE IN PROGRESS</span>
+        <h2>More projects coming soon</h2>
+        <p>
+          I’m currently building more practical projects and will add them here as each one
+          reaches a stage worth sharing.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> Kazi Shahriar Sharif. All rights reserved.</p>
+      <a href="#main-content">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+  <script src="js/projects-data.js" defer></script>
+  <script src="js/projects.js" defer></script>
+</body>
+</html>

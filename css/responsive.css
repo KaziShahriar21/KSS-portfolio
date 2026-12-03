@@ -1,0 +1,201 @@
+/* =========================================================
+   RESPONSIVE
+   Page-specific responsive overrides.
+   Global responsive rules (header, navigation, containers)
+   live in styles.css.
+========================================================= */
+
+
+/* =========================================================
+   HOMEPAGE
+========================================================= */
+
+/* ---------- Tablet ---------- */
+@media (max-width: 900px) {
+  .hero {
+    min-height: auto;
+    grid-template-columns: minmax(0, 1.1fr) minmax(250px, .9fr);
+    gap: 35px;
+    padding-block: 70px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.7rem, 6vw, 4.2rem);
+  }
+
+  .hero-visual {
+    width: min(100%, 340px);
+  }
+
+  .intro-strip-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 24px;
+  }
+
+  .focus-items {
+    gap: 14px 25px;
+  }
+}
+
+/* ---------- Large phone ---------- */
+@media (max-width: 680px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding-block: 54px 58px;
+  }
+
+  .hero-copy {
+    order: 1;
+  }
+
+  .hero-visual {
+    order: 0;
+    width: min(75%, 290px);
+    padding-top: 8px;
+  }
+
+  .hero h1 {
+    max-width: 540px;
+    font-size: clamp(2.65rem, 11vw, 4rem);
+  }
+
+  .hero-description {
+    font-size: .96rem;
+  }
+
+  .hero-socials {
+    margin-top: 30px;
+  }
+
+  .visual-note {
+    right: -24px;
+  }
+
+  .intro-strip-inner {
+    gap: 16px;
+  }
+
+  .focus-items {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .featured-section {
+    padding-block: 65px 70px;
+  }
+
+  .featured-project {
+    grid-template-columns: 1fr;
+  }
+
+  .project-visual {
+    min-height: 265px;
+  }
+
+  .project-info {
+    padding: 28px 25px 32px;
+  }
+
+  .closing-cta {
+    padding-block: 45px;
+  }
+
+  .closing-cta-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* ---------- Small phone ---------- */
+@media (max-width: 420px) {
+  .hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .social-divider {
+    display: none;
+  }
+
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+
+/* =========================================================
+   INNER PAGES — About, Projects, Resume, Contact
+========================================================= */
+
+/* ---------- Tablet / large phone ---------- */
+@media (max-width: 760px) {
+  .about-grid,
+  .project-detail-card,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .project-detail-visual {
+    min-height: 310px;
+  }
+
+  .resume-topline {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 540px) {
+  .content-section {
+    margin-top: 54px;
+  }
+
+  .resume-header {
+    flex-direction: column;
+  }
+
+  .resume-photo {
+    width: 76px;
+    height: 76px;
+    flex-basis: 76px;
+  }
+
+  .resume-contact {
+    align-self: flex-start;
+  }
+
+  .skill-groups {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .resume-entry {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .contact-method {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+}

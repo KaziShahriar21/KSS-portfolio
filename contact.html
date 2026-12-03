@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Kazi Shahriar Sharif for professional opportunities and collaboration.">
+  <meta name="theme-color" content="#f7f8fa">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kazi Shahriar Sharif | Contact">
+  <meta property="og:description" content="Contact Kazi Shahriar Sharif for professional opportunities and collaboration.">
+
+  <title>Kazi Shahriar Sharif | Contact</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- ========== Header ========== -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Kazi Shahriar Sharif — Home">
+      <span class="brand-mark" aria-hidden="true">KS</span>
+      <span>
+        <span class="brand-name">Kazi Shahriar Sharif</span>
+        <span class="brand-subtitle">Computer Science &amp; Engineering</span>
+      </span>
+    </a>
+
+    <button
+      id="menu-toggle"
+      class="menu-toggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="main-navigation"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="main-navigation" class="main-navigation" aria-label="Main navigation">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="projects.html" data-page="projects.html">Projects</a>
+      <a href="resume.html" data-page="resume.html">Resume</a>
+      <a href="contact.html" data-page="contact.html" class="nav-contact">
+        Contact <span aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- ========== Main content ========== -->
+  <main id="main-content" class="container page-main">
+    <p class="eyebrow">Let’s start a conversation</p>
+    <h1 class="page-title">Get in touch</h1>
+    <p class="page-intro">
+      For relevant early-career opportunities, collaboration, or professional connections, you can
+      reach out using the contact options below.
+    </p>
+
+    <section class="contact-layout content-section">
+      <!-- Contact details -->
+      <div class="contact-copy">
+        <div class="contact-icon" aria-hidden="true">✉</div>
+        <h2>I’d be glad to hear from you.</h2>
+        <p>
+          I’m interested in connecting with people working in software development, technology,
+          and applied AI.
+        </p>
+
+        <div class="contact-methods" id="contact-methods">
+          <a href="mailto:kazishahriar90@gmail.com">kazishahriar90@gmail.com</a>
+          <a href="https://www.linkedin.com/in/shahriar-kazi-827827450/" target="_blank" rel="noopener noreferrer">
+            LinkedIn <span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://github.com/KaziShahriar21" target="_blank" rel="noopener noreferrer">
+            GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact form -->
+      <form class="surface-card contact-form" id="contact-form">
+        <h2>Send a message</h2>
+        <p class="muted">Submitting this form opens your email app with your message ready to send.</p>
+
+        <label for="sender-name">Your name</label>
+        <input
+          id="sender-name"
+          name="name"
+          type="text"
+          autocomplete="name"
+          required
+          maxlength="100"
+          placeholder="Your name"
+        >
+
+        <label for="sender-email">Your email</label>
+        <input
+          id="sender-email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+          maxlength="160"
+          placeholder="you@example.com"
+        >
+
+        <label for="message-subject">Subject</label>
+        <input
+          id="message-subject"
+          name="subject"
+          type="text"
+          required
+          maxlength="140"
+          placeholder="What would you like to discuss?"
+        >
+
+        <label for="message-body">Message</label>
+        <textarea
+          id="message-body"
+          name="message"
+          rows="5"
+          required
+          maxlength="5000"
+          placeholder="Write your message..."
+        ></textarea>
+
+        <button class="button primary" type="submit">Prepare email ↗</button>
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> Kazi Shahriar Sharif. All rights reserved.</p>
+      <a href="#main-content">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- site-config.js must load before contact.js; "defer" keeps this order -->
+  <script src="js/app.js" defer></script>
+  <script src="js/site-config.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>
